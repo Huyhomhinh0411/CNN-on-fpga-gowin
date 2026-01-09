@@ -1,0 +1,13 @@
+#ifndef GOWIN_MJB_DEFINE_H
+#define GOWIN_MJB_DEFINE_H
+
+#define FRONTEND_CAMERA_IN
+
+#define BACKEND_LED_OUT
+#define BACKEND_HDMI_OUT
+#define BACKEND_UART_OUT
+
+#define ENABLE_INPUT_DEBUG
+#define ENABLE_OUTPUT_DEBUG
+
+#endif

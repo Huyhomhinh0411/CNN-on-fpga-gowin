@@ -1,0 +1,152 @@
+[
+ {
+  "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+  "InstLine" : 1,
+  "InstName" : "fpga_top",
+  "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "fpga_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+    "InstLine" : 56,
+    "InstName" : "u_pll",
+    "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/gowin_rpll/gowin_rpll.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_rPLL"
+   },
+   {
+    "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+    "InstLine" : 70,
+    "InstName" : "u_prom_color",
+    "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/gowin_prom/gowin_prom.v",
+    "ModuleLine" : 10,
+    "ModuleName" : "Gowin_pROM"
+   },
+   {
+    "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+    "InstLine" : 162,
+    "InstName" : "u_ai_brain",
+    "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/ai_core.v",
+    "ModuleLine" : 1,
+    "ModuleName" : "ai_core",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/ai_core.v",
+      "InstLine" : 47,
+      "InstName" : "rom_inst",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/weights_rom.v",
+      "ModuleLine" : 1,
+      "ModuleName" : "weights_rom"
+     }
+    ]
+   },
+   {
+    "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+    "InstLine" : 192,
+    "InstName" : "u_hdmi_tx_top",
+    "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+    "ModuleLine" : 11,
+    "ModuleName" : "hdmi_tx_top",
+    "SubInsts" : [
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 213,
+      "InstName" : "u_tmds_encode_red",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tmds_encode.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tmds_encode"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 224,
+      "InstName" : "u_tmds_encode_green",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tmds_encode.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tmds_encode"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 235,
+      "InstName" : "u_tmds_encode_blue",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tmds_encode.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tmds_encode"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 255,
+      "InstName" : "u_hdmi_async_fifo",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_async_fifo.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_async_fifo"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 335,
+      "InstName" : "u0p_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 336,
+      "InstName" : "u0n_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 337,
+      "InstName" : "u1p_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 338,
+      "InstName" : "u1n_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 339,
+      "InstName" : "u2p_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 340,
+      "InstName" : "u2n_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 341,
+      "InstName" : "u3p_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     },
+     {
+      "InstFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+      "InstLine" : 342,
+      "InstName" : "u3n_ddr",
+      "ModuleFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+      "ModuleLine" : 9,
+      "ModuleName" : "hdmi_tddr"
+     }
+    ]
+   }
+  ]
+ }
+]

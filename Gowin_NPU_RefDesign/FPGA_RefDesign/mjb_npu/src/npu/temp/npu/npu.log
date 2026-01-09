@@ -1,0 +1,68 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ahb_regs.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\flash_controller_qspi.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_comp.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_compute.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_pool.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_pool_addr_gen.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_integration.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_interface.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_controller.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_io4x.v'
+Analyzing Verilog file 'D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v'
+Compiling module 'NPU_Top'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v":11)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_integration.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ahb_regs.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_comp.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (EX3791) : Expression size ** truncated to fit in target size **("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_compute.v":0)
+WARN  (EX3791) : Expression size ** truncated to fit in target size **("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_compute.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_pool.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_pool_addr_gen.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_controller.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_interface.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\psram_io4x.v":0)
+WARN  (EX3670) : Actual bit length ** differs from formal bit length ** for port '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_integration.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\flash_controller_qspi.v":0)
+WARN  (EX3791) : Expression size ** truncated to fit in target size **("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\flash_controller_qspi.v":0)
+Compiling module '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\flash_controller_qspi.v":0)
+WARN  (EX3791) : Expression size ** truncated to fit in target size **("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\flash_controller_qspi.v":0)
+WARN  (EX3670) : Actual bit length ** differs from formal bit length ** for port '**'("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_integration.v":0)
+NOTE  (EX0101) : Current top module is "NPU_Top"
+[5%] Running netlist conversion ...
+WARN  (CV0018) : Input HTRANSS[0] is unused("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v":32)
+WARN  (CV0016) : Input HSIZES is unused("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v":33)
+WARN  (CV0019) : Inout IO_psram_rwds[1] is unused("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v":19)
+WARN  (CV0021) : Inout IO_psram_dq[15:8] is unused("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\npu_top.v":20)
+Running device independent optimization ...
+WARN  (DI0003) : Latch inferred for net 'in_y[7]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[6]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[5]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[4]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[3]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[2]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[1]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+WARN  (DI0003) : Latch inferred for net 'in_y[0]';We do not recommend the use of latches in FPGA designs, as they may lead to timing problems("D:\Gowin\Gowin_V1.9.8.07_Education\IDE\ipcore\NPU\data\ml_conv_addr_gen.v":0)
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\liukai\Desktop\mjb_npu\src\npu\temp\npu\npu.vg" completed
+Generate template file "C:\Users\liukai\Desktop\mjb_npu\src\npu\temp\npu\npu_tmp.v" completed
+[100%] Generate report file "C:\Users\liukai\Desktop\mjb_npu\src\npu\temp\npu\npu_syn.rpt.html" completed
+GowinSynthesis finish

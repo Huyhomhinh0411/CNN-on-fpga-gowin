@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="fpga_top" Register="49" Alu="6" Lut="101" T_Register="658(49)" T_Alu="1023(6)" T_Lut="2498(101)" T_MULT18X18="6(0)" T_Bsram="44(0)" T_Ssram="16(0)">
+ <SubModule name="u_pll"/>
+ <SubModule name="u_prom_color" Register="4" Lut="213" Bsram="44" T_Register="4(4)" T_Lut="213(213)" T_Bsram="44(44)"/>
+ <SubModule name="u_ai_brain" Register="208" Alu="988" Lut="305" MULT18X18="6" T_Register="208(208)" T_Alu="988(988)" T_Lut="1841(305)" T_MULT18X18="6(6)">
+  <SubModule name="rom_inst" Lut="1536" T_Lut="1536(1536)"/>
+ </SubModule>
+ <SubModule name="u_hdmi_tx_top" Register="132" Lut="95" T_Register="397(132)" T_Alu="29(0)" T_Lut="343(95)" T_Ssram="16(0)">
+  <SubModule name="u_tmds_encode_red" Register="52" Alu="4" Lut="56" T_Register="52(52)" T_Alu="4(4)" T_Lut="56(56)"/>
+  <SubModule name="u_tmds_encode_green" Register="46" Alu="4" Lut="56" T_Register="46(46)" T_Alu="4(4)" T_Lut="56(56)"/>
+  <SubModule name="u_tmds_encode_blue" Register="53" Alu="4" Lut="56" T_Register="53(53)" T_Alu="4(4)" T_Lut="56(56)"/>
+  <SubModule name="u_hdmi_async_fifo" Register="90" Alu="17" Lut="71" Ssram="16" T_Register="90(90)" T_Alu="17(17)" T_Lut="71(71)" T_Ssram="16(16)"/>
+  <SubModule name="u0p_ddr" Register="3" Lut="2" T_Register="3(3)" T_Lut="2(2)"/>
+  <SubModule name="u0n_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u1p_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u1n_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u2p_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u2n_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u3p_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+  <SubModule name="u3n_ddr" Register="3" Lut="1" T_Register="3(3)" T_Lut="1(1)"/>
+ </SubModule>
+</Module>

@@ -1,0 +1,50 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_prom\gowin_prom.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_rpll\gowin_rpll.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_async_fifo.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tddr.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tmds_encode.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tx_top.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\ai_core.v'
+Analyzing Verilog file 'C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\weights_rom.v'
+Compiling module 'fpga_top'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":1)
+Compiling module 'Gowin_rPLL(rpll_inst IDIV_SEL=2,rpll_inst FBDIV_SEL=37,rpll_inst ODIV_SEL=4)'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_rpll\gowin_rpll.v":10)
+WARN  (EX3044) : Overwriting previous value of parameter 'rpll_inst.IDIV_SEL'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_rpll\gowin_rpll.v":44)
+WARN  (EX3044) : Overwriting previous value of parameter 'rpll_inst.FBDIV_SEL'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_rpll\gowin_rpll.v":46)
+WARN  (EX3044) : Overwriting previous value of parameter 'rpll_inst.ODIV_SEL'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_rpll\gowin_rpll.v":48)
+Compiling module 'Gowin_pROM'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\gowin_prom\gowin_prom.v":10)
+WARN  (EX3791) : Expression size 21 truncated to fit in target size 20("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":99)
+WARN  (EX3791) : Expression size 4 truncated to fit in target size 3("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":121)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 11("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":133)
+WARN  (EX3791) : Expression size 12 truncated to fit in target size 11("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":135)
+WARN  (EX3791) : Expression size 32 truncated to fit in target size 12("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\RTL\fpga_top.v":144)
+Compiling module 'ai_core'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\ai_core.v":1)
+WARN  (EX3780) : Using initial value of 'bias_vals' since it is never assigned("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\ai_core.v":70)
+Compiling module 'weights_rom'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\weights_rom.v":1)
+Compiling module 'hdmi_tx_top'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tx_top.v":11)
+Compiling module 'hdmi_tmds_encode'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tmds_encode.v":9)
+Compiling module 'hdmi_async_fifo(DW=30,EA=5)'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_async_fifo.v":9)
+Extracting RAM for identifier 'buffer'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_async_fifo.v":30)
+Compiling module 'hdmi_tddr'("C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\src\hdmi_tddr.v":9)
+NOTE  (EX0101) : Current top module is "fpga_top"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\impl\gwsynthesis\hdmi.vg" completed
+[100%] Generate report file "C:\Users\ADMIN\Downloads\PBL5\FPGA-HDMI-maintest\fpga_example\impl\gwsynthesis\hdmi_syn.rpt.html" completed
+GowinSynthesis finish

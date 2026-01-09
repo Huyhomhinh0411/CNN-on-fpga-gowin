@@ -1,0 +1,49 @@
+{
+ "Device" : "GW2A-18C",
+ "Files" : [
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/RTL/fpga_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/gowin_prom/gowin_prom.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/gowin_rpll/gowin_rpll.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_async_fifo.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tddr.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tmds_encode.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/hdmi_tx_top.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/ai_core.v",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/src/weights_rom.v",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "C:/Users/ADMIN/Downloads/PBL5/FPGA-HDMI-maintest/fpga_example/impl/temp/rtl_parser.result",
+ "Top" : "fpga_top",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}
